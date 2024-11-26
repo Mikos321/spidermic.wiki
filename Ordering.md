@@ -1,0 +1,1 @@
+This page will quickly guide you through the process of ordering your array from JLCpcb.
